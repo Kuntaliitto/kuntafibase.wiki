@@ -1,1 +1,0 @@
-Kuntafibase is Drupal 8 distribution based on Thunder distribution with additional content types and features.
