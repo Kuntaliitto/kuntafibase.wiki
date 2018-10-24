@@ -1,0 +1,17 @@
+Yhteystiedot/Henkilökortti [x]
+  * Etunimi [x]
+  * Sukunimi [x]
+  * Titteli [x]
+  * Kieli [x]
+  * Kuva (relaatio) / (do not show picture []) 
+  * Yhteydet: Puhelinnumero (do not show mobile []), Kännykkä, Sähköposti, Twitter [x]
+  * Luokittelu: Tiimi, Yksikkö, Organisaatio [x]
+  * AD Group [x]
+  * Palvelee ruotsiksi [] [x]
+  * Vastuualueet (do not show responsibilities [] ) [x]
+  * Palvelutiedot: Otsikko, Kuvaus [x]
+  * Viittaus drupal -käyttäjään
+  * Lisätietoa -kenttä [x]
+  * Älä näytä henkilöstöhakemistossa [] [x]
+  * Do not update from AD [] [x]
+  * Updated from (AD), Update IP (AD), Update time (AD) [x]
